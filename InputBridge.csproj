@@ -9,6 +9,6 @@
   </PropertyGroup>
   <ItemGroup>
     <EmbeddedResource Include="Dashboard.html" />
-    <None Update="Start-InputBridge.cmd;Start-InputBridge.command;New-InputBridgeShortcut.ps1" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="Start-InputBridge.cmd;Switch-InputBridge.cmd;Start-InputBridge.command;New-InputBridgeShortcut.ps1" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

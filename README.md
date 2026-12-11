@@ -36,6 +36,10 @@ InputBridge 화면에서 `1`–`4`는 연결된 HDMI 포트를 바로 선택하�
 
 ### Windows 전역 단축키
 
+키맵 프로그램에서 실행할 파일을 고를 수 있다면, Windows ZIP을 풀고 `Switch-InputBridge.cmd`를 지정한다. 인자 없이 실행하면 다음 연결 입력으로 전환한다. 프로그램이 인자도 받는다면 `HDMI_3`처럼 포트 ID를 지정할 수 있다.
+
+### Windows 바로 가기 키
+
 Windows ZIP을 풀고 그 폴더에서 PowerShell을 연다. 다음 명령은 바탕 화면에 바로 가기를 만들고 `Ctrl+Alt+F9`에 다음 연결 입력 전환을 지정한다.
 
 ```powershell
