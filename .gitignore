@@ -1,0 +1,6 @@
+bin/
+obj/
+dist/
+tv.json
+tv-*.tmp
+.DS_Store
